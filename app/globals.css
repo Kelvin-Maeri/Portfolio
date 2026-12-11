@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-accent: #22d3ee;
+  --color-navy: #0a0f1c;
+  --color-panel: #111827;
+}
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  background: var(--color-navy);
+  color: #e5e7eb;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Fixed background image with a dark overlay for readability */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background-image:
+    linear-gradient(rgba(10, 15, 28, 0.7), rgba(10, 15, 28, 0.88)),
+    url("/bg.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+html {
+  scroll-behavior: smooth;
+}
