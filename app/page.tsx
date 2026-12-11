@@ -65,7 +65,7 @@ const projects = [
     description:
       "A Flutter-based mobile payment app designed to facilitate secure and efficient digital transactions.",
     tech: ["Flutter"],
-        image: "/projects/scan-to-pay.PNG",
+                image: "/projects/Scan-to-pay.PNG",
     live: "",
     code: "",
   },
