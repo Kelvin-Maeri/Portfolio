@@ -1,4 +1,5 @@
 import Navbar from "./components/Navbar";
+import ScrollReveal from "./components/ScrollReveal";
 import Image from "next/image";
 const contacts = [
   {
@@ -134,7 +135,8 @@ function SectionTitle({
 export default function Home() {
   return (
     <>
-      <Navbar />
+            <Navbar />
+      <ScrollReveal />
       <main id="top">
             {/* Hero */}
       <section className="mx-auto grid min-h-[calc(100vh-4rem)] max-w-6xl items-center gap-12 px-6 py-16 lg:grid-cols-2">

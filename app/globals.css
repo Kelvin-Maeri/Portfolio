@@ -42,3 +42,15 @@ html {
   scroll-behavior: smooth;
   scroll-padding-top: 5rem;
 }
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition:
+    opacity 0.7s ease,
+    transform 0.7s ease;
+}
+
+.reveal-visible {
+  opacity: 1;
+  transform: none;
+}
