@@ -21,6 +21,9 @@ const jetbrains = JetBrains_Mono({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://kelvinmaeri.vercel.app"),
+  verification: {
+    google: "rxh2fTkVHumw6PWOEm_WyKRV2kP8zORhEevH5gHYApQ",
+  },
   title: "Kelvin Motari Maeri | IT & Systems Operations | Cybersecurity & SOC",
   description:
     "Portfolio of Kelvin Motari Maeri: IT support, network administration and cybersecurity (SOC) professional based in Kenya.",
@@ -32,7 +35,6 @@ export const metadata: Metadata = {
     siteName: "Kelvin Motari Maeri",
   },
 };
-
 export default function RootLayout({
   children,
 }: Readonly<{
