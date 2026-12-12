@@ -416,23 +416,54 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Education */}
+            {/* Education */}
       <section id="education" className="py-20">
-        <SectionTitle>Education</SectionTitle>
-        <div className="mt-8 space-y-6">
-          <div>
-            <h3 className="text-xl font-semibold">
+        <SectionTitle label="05 / Education">
+          Where I{" "}
+          <span className="font-serif font-normal italic text-accent">
+            studied
+          </span>
+        </SectionTitle>
+
+        <div className="mt-10 grid gap-6 lg:grid-cols-2">
+          <div className={card}>
+            <div className="flex items-center justify-between gap-4">
+              <p className="font-mono text-xs uppercase tracking-widest text-zinc-400">
+                Sep 2026 – Dec 2026
+              </p>
+              <span className="rounded-full border border-white/10 px-3 py-1 font-mono text-[10px] uppercase tracking-widest text-accent">
+                In progress
+              </span>
+            </div>
+            <h3 className="mt-4 text-2xl font-semibold">
               Certificate in Security Operations Center (SOC) Analyst
             </h3>
-            <p className="text-sm text-accent">
-              Cisco Networking Academy · September 2026 – December 2026 (in
-              progress)
+            <p className="mt-1 text-sm text-zinc-400">
+              Cisco Networking Academy
+            </p>
+            <p className="mt-4 text-sm leading-relaxed text-zinc-400">
+              Security monitoring, log analysis, threat detection and incident
+              response fundamentals.
             </p>
           </div>
-          <div>
-            <h3 className="text-xl font-semibold">BSc in Computer Science</h3>
-            <p className="text-sm text-accent">
-              Chuka University, Kenya · September 2020 – November 2024
+
+          <div className={card}>
+            <div className="flex items-center justify-between gap-4">
+              <p className="font-mono text-xs uppercase tracking-widest text-zinc-400">
+                Sep 2020 – Nov 2024
+              </p>
+              <span className="rounded-full border border-white/10 px-3 py-1 font-mono text-[10px] uppercase tracking-widest text-accent">
+                Graduated
+              </span>
+            </div>
+            <h3 className="mt-4 text-2xl font-semibold">
+              BSc in Computer Science
+            </h3>
+            <p className="mt-1 text-sm text-zinc-400">
+              Chuka University, Kenya
+            </p>
+            <p className="mt-4 text-sm leading-relaxed text-zinc-400">
+              Foundation in programming, networking, databases and systems.
             </p>
           </div>
         </div>
